@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="TikTok sponsored ad 1080x1920 safe zone overlay">
+  <title>TikTok Ad Placement 1080×1920 Safe-Zone Overlay (v1.2.0)</title>
+  <desc>Practical 9:16 safe-zone reference guide for TikTok Paid Ads (+4.5% / +86 px bottom CTA clearance). Safe box: x=48, y=220, width=872, height=1034.</desc>
+  <g id="exclusion-zones">
+    <rect x="0" y="0" width="1080" height="220" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="0" y="1340" width="1080" height="580" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="0" y="1254" width="1080" height="86" fill="#F59E0B" fill-opacity="0.34" />
+    <rect x="920" y="220" width="160" height="1034" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="0" y="220" width="48" height="1034" fill="#EF4444" fill-opacity="0.22" />
+    <line x1="0" y1="220" x2="1080" y2="220" stroke="#EF4444" stroke-opacity="0.7" stroke-width="2" />
+    <line x1="0" y1="1254" x2="1080" y2="1254" stroke="#F59E0B" stroke-opacity="0.9" stroke-width="2" stroke-dasharray="10 8" />
+    <line x1="0" y1="1340" x2="1080" y2="1340" stroke="#EF4444" stroke-opacity="0.7" stroke-width="2" />
+    <line x1="920" y1="220" x2="920" y2="1254" stroke="#EF4444" stroke-opacity="0.7" stroke-width="2" />
+  </g>
+  <g id="ui-chrome-hints">
+    <circle cx="1000" cy="768" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="872" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="976" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="1080" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="1184" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <rect x="48" y="1272" width="840" height="50" rx="12" fill="#F59E0B" fill-opacity="0.45" stroke="#FBBF24" stroke-width="2" />
+    <rect x="48" y="1396" width="300" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1444" width="620" height="26" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1488" width="480" height="26" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1536" width="360" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.22" />
+  </g>
+  <g id="safe-zone">
+    <rect x="48" y="220" width="872" height="1034" fill="none" stroke="#10B981" stroke-width="4" stroke-dasharray="20 14" />
+    <path d="M 48 254 L 48 220 L 82 220 M 886 220 L 920 220 L 920 254 M 48 1220 L 48 1254 L 82 1254 M 886 1254 L 920 1254 L 920 1220" fill="none" stroke="#10B981" stroke-width="6" stroke-linecap="square" />
+    <line x1="462" y1="737" x2="506" y2="737" stroke="#10B981" stroke-opacity="0.55" stroke-width="2" />
+    <line x1="484" y1="715" x2="484" y2="759" stroke="#10B981" stroke-opacity="0.55" stroke-width="2" />
+  </g>
+  <g id="labels" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="110" y="82" width="860" height="56" rx="14" fill="#0F172A" fill-opacity="0.74" />
+    <text x="540" y="119" text-anchor="middle" fill="#FFFFFF" font-size="25" font-weight="700">TIKTOK AD · TOP EXCLUSION: 220 px (11.5%)</text>
+
+    <rect x="64" y="236" width="600" height="44" rx="10" fill="#0F172A" fill-opacity="0.74" stroke="#10B981" stroke-width="2" />
+    <text x="80" y="265" fill="#10B981" font-size="21" font-weight="600">AD SAFE AREA · 872 × 1034 px (X: 48–920, Y: 220–1254)</text>
+
+    <text x="938" y="282" fill="#FFFFFF" font-size="22" font-weight="700">RIGHT</text>
+    <text x="938" y="312" fill="#FFFFFF" font-size="22" font-weight="600">160 px</text>
+    <text x="938" y="340" fill="#FFFFFF" fill-opacity="0.85" font-size="20">(14.8%)</text>
+
+    <text x="468" y="1305" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="700">SPONSORED CTA BANNER ZONE (+86 px / +4.5%)</text>
+
+    <rect x="110" y="1662" width="860" height="68" rx="14" fill="#0F172A" fill-opacity="0.74" />
+    <text x="540" y="1707" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="700">AD BOTTOM EXCLUSION: 666 px (34.7%)</text>
+
+    <text x="540" y="1798" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.78" font-size="20">Shortsy Safe-Zone Reference Pack v1.2.0 · 1080×1920 (9:16) · MIT License</text>
+    <text x="540" y="1832" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.72" font-size="19">Reference guide only — platform UI chrome varies by device, OS, and A/B tests.</text>
+  </g>
+</svg>

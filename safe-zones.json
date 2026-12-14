@@ -1,0 +1,582 @@
+{
+  "name": "shortsy-safe-zone-pack",
+  "version": "1.2.0",
+  "license": "MIT",
+  "published_by": "Shortsy (https://shortsyflow.com)",
+  "bundle": "shortsy-safe-zone-pack-v1.2.0.zip",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "aspect_ratio": "9:16"
+  },
+  "disclaimer": "Platform UI chrome varies by device aspect ratio (e.g., 16:9, 19.5:9, 20:9), OS version (iOS/Android), display scaling, caption expansion state, and active platform A/B UI tests. These overlays are practical reference guides for vertical editing rather than universal pixel guarantees.",
+  "test_conditions": {
+    "reference_canvas": "1080x1920 (9:16 full-bleed vertical video)",
+    "device_aspect_ratios_considered": [
+      "16:9 (1080x1920 classic vertical)",
+      "19.5:9 (iPhone 14/15/16 class mobile viewports)",
+      "20:9 (modern Android flagship viewports)"
+    ],
+    "os_environments": [
+      "iOS mobile app",
+      "Android mobile app"
+    ],
+    "caption_state": "Default 2-line collapsed description plus active right-hand engagement rail",
+    "methodology": "Conservative practical envelope designed to protect burned-in subtitles, opening hooks, and speaker faces across common mobile viewports."
+  },
+  "variants": {
+    "organic": {
+      "label": "Organic Post",
+      "extra_bottom_pct": 0.0,
+      "extra_bottom_px": 0,
+      "max_bottom_pct": 44.0,
+      "description": "Default organic feed UI chrome (collapsed 2-line caption, profile/follow row, audio attribution, and right-hand engagement rail)."
+    },
+    "ad": {
+      "label": "Sponsored / Paid Ad (+4.5% CTA)",
+      "extra_bottom_pct": 4.5,
+      "extra_bottom_px": 86,
+      "max_bottom_pct": 44.0,
+      "description": "Adds a +4.5% (+86 px on 1080x1920) bottom margin for the persistent Sponsored CTA button banner above the organic metadata stack, capped at 44.0% max bottom exclusion."
+    }
+  },
+  "universal_cross_platform_safe_box_px": {
+    "x": 48,
+    "y": 240,
+    "x2": 900,
+    "y2": 1300,
+    "width": 852,
+    "height": 1060,
+    "note": "Organic intersection of YouTube Shorts, Instagram Reels, and TikTok exclusion margins. Keep critical captions inside this box when cross-posting one organic render to all three platforms.",
+    "files": {
+      "png": "cross-platform-universal-1080x1920-safe-zone.png",
+      "svg": "cross-platform-universal-1080x1920-safe-zone.svg"
+    }
+  },
+  "universal_cross_platform_ad_safe_box_px": {
+    "x": 48,
+    "y": 240,
+    "x2": 900,
+    "y2": 1214,
+    "width": 852,
+    "height": 974,
+    "note": "Sponsored/Ad intersection of YouTube Shorts, Instagram Reels, and TikTok (+4.5% / +86 px bottom CTA clearance). Use this tighter box for paid vertical ad creatives.",
+    "files": {
+      "png": "cross-platform-universal-ad-1080x1920-safe-zone.png",
+      "svg": "cross-platform-universal-ad-1080x1920-safe-zone.svg"
+    }
+  },
+  "platforms": {
+    "cross-platform-universal": {
+      "name": "Cross-Platform Universal (Shorts + Reels + TikTok)",
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "intersects": [
+        "youtube-shorts",
+        "instagram-reels",
+        "tiktok"
+      ],
+      "exclusions_px": {
+        "top": 240,
+        "bottom": 620,
+        "left": 48,
+        "right": 180
+      },
+      "exclusions_pct": {
+        "top": 12.5,
+        "bottom": 32.29,
+        "left": 4.44,
+        "right": 16.67
+      },
+      "safe_box_px": {
+        "x": 48,
+        "y": 240,
+        "x2": 900,
+        "y2": 1300,
+        "width": 852,
+        "height": 1060
+      },
+      "safe_box_pct": {
+        "x": 4.44,
+        "y": 12.5,
+        "width": 78.89,
+        "height": 55.21
+      },
+      "ui_elements": {
+        "top": "Envelope covering Shorts (240 px), TikTok (220 px), and Reels (210 px) top bars",
+        "bottom": "Envelope covering Shorts (620 px), TikTok (580 px), and Reels (560 px) organic caption/chrome stacks (+86 px for ad CTA)",
+        "right": "Envelope covering Shorts (180 px), TikTok (160 px), and Reels (150 px) engagement rails",
+        "left": "48 px shared edge bleed margin for curved displays and 19.5:9 / 20:9 crops"
+      },
+      "files": {
+        "png": "cross-platform-universal-1080x1920-safe-zone.png",
+        "svg": "cross-platform-universal-1080x1920-safe-zone.svg"
+      },
+      "presets": {
+        "organic": {
+          "exclusions_px": {
+            "top": 240,
+            "bottom": 620,
+            "left": 48,
+            "right": 180
+          },
+          "exclusions_pct": {
+            "top": 12.5,
+            "bottom": 32.29,
+            "left": 4.44,
+            "right": 16.67
+          },
+          "safe_box_px": {
+            "x": 48,
+            "y": 240,
+            "x2": 900,
+            "y2": 1300,
+            "width": 852,
+            "height": 1060
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 12.5,
+            "width": 78.89,
+            "height": 55.21
+          },
+          "safe_area_pct": 43.55,
+          "files": {
+            "png": "cross-platform-universal-1080x1920-safe-zone.png",
+            "svg": "cross-platform-universal-1080x1920-safe-zone.svg"
+          }
+        },
+        "ad": {
+          "exclusions_px": {
+            "top": 240,
+            "bottom": 706,
+            "left": 48,
+            "right": 180
+          },
+          "exclusions_pct": {
+            "top": 12.5,
+            "bottom": 36.77,
+            "left": 4.44,
+            "right": 16.67
+          },
+          "formula_bottom_pct": 36.79,
+          "safe_box_px": {
+            "x": 48,
+            "y": 240,
+            "x2": 900,
+            "y2": 1214,
+            "width": 852,
+            "height": 974
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 12.5,
+            "width": 78.89,
+            "height": 50.73
+          },
+          "safe_area_pct": 40.02,
+          "files": {
+            "png": "cross-platform-universal-ad-1080x1920-safe-zone.png",
+            "svg": "cross-platform-universal-ad-1080x1920-safe-zone.svg"
+          }
+        }
+      }
+    },
+    "youtube-shorts": {
+      "name": "YouTube Shorts",
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "exclusions_px": {
+        "top": 240,
+        "bottom": 620,
+        "left": 48,
+        "right": 180
+      },
+      "exclusions_pct": {
+        "top": 12.5,
+        "bottom": 32.29,
+        "left": 4.44,
+        "right": 16.67
+      },
+      "observed_range_px": {
+        "top": [
+          190,
+          288
+        ],
+        "bottom": [
+          576,
+          672
+        ],
+        "left": [
+          40,
+          60
+        ],
+        "right": [
+          130,
+          192
+        ]
+      },
+      "safe_box_px": {
+        "x": 48,
+        "y": 240,
+        "x2": 900,
+        "y2": 1300,
+        "width": 852,
+        "height": 1060
+      },
+      "safe_box_pct": {
+        "x": 4.44,
+        "y": 12.5,
+        "width": 78.89,
+        "height": 55.21
+      },
+      "ui_elements": {
+        "top": "Status bar, Shorts search, overflow menu, optional live/topic chips",
+        "bottom": "Channel handle, Subscribe button, 2-3 line title/description, audio ticker, playback scrubber (+86 px Sponsored CTA banner in Ad placements)",
+        "right": "Like, Dislike, Comment, Share, Remix, and sound thumbnail rail",
+        "left": "Edge bleed margin for curved/bezel displays and 19.5:9 viewport crops"
+      },
+      "files": {
+        "png": "youtube-shorts-1080x1920-safe-zone.png",
+        "svg": "youtube-shorts-1080x1920-safe-zone.svg"
+      },
+      "presets": {
+        "organic": {
+          "exclusions_px": {
+            "top": 240,
+            "bottom": 620,
+            "left": 48,
+            "right": 180
+          },
+          "exclusions_pct": {
+            "top": 12.5,
+            "bottom": 32.29,
+            "left": 4.44,
+            "right": 16.67
+          },
+          "safe_box_px": {
+            "x": 48,
+            "y": 240,
+            "x2": 900,
+            "y2": 1300,
+            "width": 852,
+            "height": 1060
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 12.5,
+            "width": 78.89,
+            "height": 55.21
+          },
+          "safe_area_pct": 43.55,
+          "files": {
+            "png": "youtube-shorts-1080x1920-safe-zone.png",
+            "svg": "youtube-shorts-1080x1920-safe-zone.svg"
+          }
+        },
+        "ad": {
+          "exclusions_px": {
+            "top": 240,
+            "bottom": 706,
+            "left": 48,
+            "right": 180
+          },
+          "exclusions_pct": {
+            "top": 12.5,
+            "bottom": 36.77,
+            "left": 4.44,
+            "right": 16.67
+          },
+          "formula_bottom_pct": 36.79,
+          "safe_box_px": {
+            "x": 48,
+            "y": 240,
+            "x2": 900,
+            "y2": 1214,
+            "width": 852,
+            "height": 974
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 12.5,
+            "width": 78.89,
+            "height": 50.73
+          },
+          "safe_area_pct": 40.02,
+          "files": {
+            "png": "youtube-shorts-ad-1080x1920-safe-zone.png",
+            "svg": "youtube-shorts-ad-1080x1920-safe-zone.svg"
+          }
+        }
+      }
+    },
+    "instagram-reels": {
+      "name": "Instagram Reels",
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "exclusions_px": {
+        "top": 210,
+        "bottom": 560,
+        "left": 48,
+        "right": 150
+      },
+      "exclusions_pct": {
+        "top": 10.94,
+        "bottom": 29.17,
+        "left": 4.44,
+        "right": 13.89
+      },
+      "observed_range_px": {
+        "top": [
+          190,
+          230
+        ],
+        "bottom": [
+          420,
+          620
+        ],
+        "left": [
+          40,
+          60
+        ],
+        "right": [
+          130,
+          160
+        ]
+      },
+      "safe_box_px": {
+        "x": 48,
+        "y": 210,
+        "x2": 930,
+        "y2": 1360,
+        "width": 882,
+        "height": 1150
+      },
+      "safe_box_pct": {
+        "x": 4.44,
+        "y": 10.94,
+        "width": 81.67,
+        "height": 59.9
+      },
+      "ui_elements": {
+        "top": "Status bar, Reels header, camera/create icon",
+        "bottom": "Profile row, Follow button, expandable caption, audio attribution pill, bottom navigation bar (+86 px Sponsored CTA banner in Ad placements)",
+        "right": "Like, Comment, Share, More (...), and audio cover rail",
+        "left": "Edge bleed margin and 4:5 profile grid crop safety"
+      },
+      "files": {
+        "png": "instagram-reels-1080x1920-safe-zone.png",
+        "svg": "instagram-reels-1080x1920-safe-zone.svg"
+      },
+      "presets": {
+        "organic": {
+          "exclusions_px": {
+            "top": 210,
+            "bottom": 560,
+            "left": 48,
+            "right": 150
+          },
+          "exclusions_pct": {
+            "top": 10.94,
+            "bottom": 29.17,
+            "left": 4.44,
+            "right": 13.89
+          },
+          "safe_box_px": {
+            "x": 48,
+            "y": 210,
+            "x2": 930,
+            "y2": 1360,
+            "width": 882,
+            "height": 1150
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 10.94,
+            "width": 81.67,
+            "height": 59.9
+          },
+          "safe_area_pct": 48.92,
+          "files": {
+            "png": "instagram-reels-1080x1920-safe-zone.png",
+            "svg": "instagram-reels-1080x1920-safe-zone.svg"
+          }
+        },
+        "ad": {
+          "exclusions_px": {
+            "top": 210,
+            "bottom": 646,
+            "left": 48,
+            "right": 150
+          },
+          "exclusions_pct": {
+            "top": 10.94,
+            "bottom": 33.65,
+            "left": 4.44,
+            "right": 13.89
+          },
+          "formula_bottom_pct": 33.67,
+          "safe_box_px": {
+            "x": 48,
+            "y": 210,
+            "x2": 930,
+            "y2": 1274,
+            "width": 882,
+            "height": 1064
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 10.94,
+            "width": 81.67,
+            "height": 55.42
+          },
+          "safe_area_pct": 45.26,
+          "files": {
+            "png": "instagram-reels-ad-1080x1920-safe-zone.png",
+            "svg": "instagram-reels-ad-1080x1920-safe-zone.svg"
+          }
+        }
+      }
+    },
+    "tiktok": {
+      "name": "TikTok",
+      "canvas": {
+        "width": 1080,
+        "height": 1920,
+        "aspect_ratio": "9:16"
+      },
+      "exclusions_px": {
+        "top": 220,
+        "bottom": 580,
+        "left": 48,
+        "right": 160
+      },
+      "exclusions_pct": {
+        "top": 11.46,
+        "bottom": 30.21,
+        "left": 4.44,
+        "right": 14.81
+      },
+      "observed_range_px": {
+        "top": [
+          160,
+          240
+        ],
+        "bottom": [
+          480,
+          640
+        ],
+        "left": [
+          40,
+          60
+        ],
+        "right": [
+          140,
+          170
+        ]
+      },
+      "safe_box_px": {
+        "x": 48,
+        "y": 220,
+        "x2": 920,
+        "y2": 1340,
+        "width": 872,
+        "height": 1120
+      },
+      "safe_box_pct": {
+        "x": 4.44,
+        "y": 11.46,
+        "width": 80.74,
+        "height": 58.33
+      },
+      "ui_elements": {
+        "top": "Status bar, LIVE button, Following/For You/Shop tabs, search icon",
+        "bottom": "Creator handle, multi-line caption/hashtags, sound marquee, anchor links, bottom tab bar (+86 px Sponsored CTA button in Ad placements)",
+        "right": "Creator avatar + follow, Like, Comment, Bookmark, Share, spinning audio disc",
+        "left": "Edge bleed margin for rounded mobile screens"
+      },
+      "files": {
+        "png": "tiktok-1080x1920-safe-zone.png",
+        "svg": "tiktok-1080x1920-safe-zone.svg"
+      },
+      "presets": {
+        "organic": {
+          "exclusions_px": {
+            "top": 220,
+            "bottom": 580,
+            "left": 48,
+            "right": 160
+          },
+          "exclusions_pct": {
+            "top": 11.46,
+            "bottom": 30.21,
+            "left": 4.44,
+            "right": 14.81
+          },
+          "safe_box_px": {
+            "x": 48,
+            "y": 220,
+            "x2": 920,
+            "y2": 1340,
+            "width": 872,
+            "height": 1120
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 11.46,
+            "width": 80.74,
+            "height": 58.33
+          },
+          "safe_area_pct": 47.1,
+          "files": {
+            "png": "tiktok-1080x1920-safe-zone.png",
+            "svg": "tiktok-1080x1920-safe-zone.svg"
+          }
+        },
+        "ad": {
+          "exclusions_px": {
+            "top": 220,
+            "bottom": 666,
+            "left": 48,
+            "right": 160
+          },
+          "exclusions_pct": {
+            "top": 11.46,
+            "bottom": 34.69,
+            "left": 4.44,
+            "right": 14.81
+          },
+          "formula_bottom_pct": 34.71,
+          "safe_box_px": {
+            "x": 48,
+            "y": 220,
+            "x2": 920,
+            "y2": 1254,
+            "width": 872,
+            "height": 1034
+          },
+          "safe_box_pct": {
+            "x": 4.44,
+            "y": 11.46,
+            "width": 80.74,
+            "height": 53.85
+          },
+          "safe_area_pct": 43.48,
+          "files": {
+            "png": "tiktok-ad-1080x1920-safe-zone.png",
+            "svg": "tiktok-ad-1080x1920-safe-zone.svg"
+          }
+        }
+      }
+    }
+  }
+}

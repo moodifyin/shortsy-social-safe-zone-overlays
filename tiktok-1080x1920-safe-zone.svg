@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="TikTok 1080x1920 safe zone overlay">
+  <title>TikTok 1080×1920 Safe-Zone Reference Overlay (v1.2.0)</title>
+  <desc>Practical 9:16 safe-zone reference guide for TikTok. Safe box: x=48, y=220, width=872, height=1120. Platform UI chrome varies by device, OS, and A/B tests.</desc>
+  <!-- Exclusion zones (non-overlapping translucent red) -->
+  <g id="exclusion-zones">
+    <rect x="0" y="0" width="1080" height="220" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="0" y="1340" width="1080" height="580" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="920" y="220" width="160" height="1120" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="0" y="220" width="48" height="1120" fill="#EF4444" fill-opacity="0.22" />
+    <line x1="0" y1="220" x2="1080" y2="220" stroke="#EF4444" stroke-opacity="0.7" stroke-width="2" />
+    <line x1="0" y1="1340" x2="1080" y2="1340" stroke="#EF4444" stroke-opacity="0.7" stroke-width="2" />
+    <line x1="920" y1="220" x2="920" y2="1340" stroke="#EF4444" stroke-opacity="0.7" stroke-width="2" />
+  </g>
+  <!-- Approximate platform UI chrome ghosts -->
+  <g id="ui-chrome-hints">
+    <circle cx="1000" cy="854" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="958" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="1062" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="1166" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="1000" cy="1270" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <rect x="48" y="1396" width="300" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1444" width="620" height="26" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1488" width="480" height="26" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1536" width="360" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.22" />
+  </g>
+  <!-- Safe area boundary -->
+  <g id="safe-zone">
+    <rect x="48" y="220" width="872" height="1120" fill="none" stroke="#10B981" stroke-width="4" stroke-dasharray="20 14" />
+    <path d="M 48 254 L 48 220 L 82 220 M 886 220 L 920 220 L 920 254 M 48 1306 L 48 1340 L 82 1340 M 886 1340 L 920 1340 L 920 1306" fill="none" stroke="#10B981" stroke-width="6" stroke-linecap="square" />
+    <line x1="462" y1="780" x2="506" y2="780" stroke="#10B981" stroke-opacity="0.55" stroke-width="2" />
+    <line x1="484" y1="758" x2="484" y2="802" stroke="#10B981" stroke-opacity="0.55" stroke-width="2" />
+  </g>
+  <!-- Annotations -->
+  <g id="labels" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="130" y="82" width="820" height="56" rx="14" fill="#0F172A" fill-opacity="0.74" />
+    <text x="540" y="119" text-anchor="middle" fill="#FFFFFF" font-size="25" font-weight="700">TIKTOK · TOP UI EXCLUSION: 220 px (11.5%)</text>
+
+    <rect x="64" y="236" width="570" height="44" rx="10" fill="#0F172A" fill-opacity="0.74" stroke="#10B981" stroke-width="2" />
+    <text x="80" y="265" fill="#10B981" font-size="21" font-weight="600">SAFE AREA · 872 × 1120 px (X: 48–920, Y: 220–1340)</text>
+
+    <text x="938" y="282" fill="#FFFFFF" font-size="22" font-weight="700">RIGHT</text>
+    <text x="938" y="312" fill="#FFFFFF" font-size="22" font-weight="600">160 px</text>
+    <text x="938" y="340" fill="#FFFFFF" fill-opacity="0.85" font-size="20">(14.8%)</text>
+
+    <rect x="140" y="1662" width="800" height="68" rx="14" fill="#0F172A" fill-opacity="0.74" />
+    <text x="540" y="1707" text-anchor="middle" fill="#FFFFFF" font-size="31" font-weight="700">BOTTOM UI EXCLUSION: 580 px (30.2%)</text>
+
+    <text x="540" y="1798" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.78" font-size="20">Shortsy Safe-Zone Reference Pack v1.2.0 · 1080×1920 (9:16) · MIT License</text>
+    <text x="540" y="1832" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.72" font-size="19">Reference guide only — platform UI chrome varies by device, OS, and A/B tests.</text>
+  </g>
+</svg>

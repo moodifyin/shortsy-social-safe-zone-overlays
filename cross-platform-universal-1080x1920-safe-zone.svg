@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="Cross-platform universal 1080x1920 safe zone overlay for YouTube Shorts, Instagram Reels, and TikTok">
+  <title>Cross-Platform Universal 1080×1920 Safe-Zone Reference Overlay (v1.2.0)</title>
+  <desc>Practical 9:16 universal safe-zone intersection for YouTube Shorts, Instagram Reels, and TikTok. Safe box: x=48, y=240, width=852, height=1060. Platform UI chrome varies by device, OS, and A/B tests.</desc>
+  <!-- Universal exclusion zones (non-overlapping translucent red) -->
+  <g id="exclusion-zones">
+    <rect x="0" y="0" width="1080" height="240" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="0" y="1300" width="1080" height="620" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="900" y="240" width="180" height="1060" fill="#EF4444" fill-opacity="0.34" />
+    <rect x="0" y="240" width="48" height="1060" fill="#EF4444" fill-opacity="0.22" />
+    <line x1="0" y1="240" x2="1080" y2="240" stroke="#EF4444" stroke-opacity="0.75" stroke-width="2" />
+    <line x1="0" y1="1300" x2="1080" y2="1300" stroke="#EF4444" stroke-opacity="0.75" stroke-width="2" />
+    <line x1="900" y1="240" x2="900" y2="1300" stroke="#EF4444" stroke-opacity="0.75" stroke-width="2" />
+  </g>
+  <!-- Individual platform boundary references inside exclusion margins -->
+  <g id="platform-reference-lines">
+    <!-- TikTok edges: top 220, bottom 1340, right 920 -->
+    <line x1="48" y1="220" x2="920" y2="220" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="10 8" />
+    <line x1="48" y1="1340" x2="920" y2="1340" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="10 8" />
+    <line x1="920" y1="220" x2="920" y2="1340" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="10 8" />
+    <!-- Instagram Reels edges: top 210, bottom 1360, right 930 -->
+    <line x1="48" y1="210" x2="930" y2="210" stroke="#FBBF24" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="6 8" />
+    <line x1="48" y1="1360" x2="930" y2="1360" stroke="#FBBF24" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="6 8" />
+    <line x1="930" y1="210" x2="930" y2="1360" stroke="#FBBF24" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="6 8" />
+  </g>
+  <!-- Approximate platform UI chrome ghosts -->
+  <g id="ui-chrome-hints">
+    <circle cx="990" cy="814" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="990" cy="918" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="990" cy="1022" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="990" cy="1126" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <circle cx="990" cy="1230" r="26" fill="none" stroke="rgba(255,255,255,0.28)" stroke-width="3" />
+    <rect x="48" y="1396" width="320" height="30" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1444" width="620" height="26" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1488" width="480" height="26" rx="10" fill="#FFFFFF" fill-opacity="0.22" />
+    <rect x="48" y="1536" width="360" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.22" />
+  </g>
+  <!-- Universal cross-platform safe area boundary -->
+  <g id="safe-zone">
+    <rect x="48" y="240" width="852" height="1060" fill="none" stroke="#10B981" stroke-width="4" stroke-dasharray="20 14" />
+    <path d="M 48 274 L 48 240 L 82 240 M 866 240 L 900 240 L 900 274 M 48 1266 L 48 1300 L 82 1300 M 866 1300 L 900 1300 L 900 1266" fill="none" stroke="#10B981" stroke-width="6" stroke-linecap="square" />
+    <line x1="452" y1="770" x2="496" y2="770" stroke="#10B981" stroke-opacity="0.55" stroke-width="2" />
+    <line x1="474" y1="748" x2="474" y2="792" stroke="#10B981" stroke-opacity="0.55" stroke-width="2" />
+  </g>
+  <!-- Annotations -->
+  <g id="labels" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+    <rect x="86" y="74" width="908" height="56" rx="14" fill="#0F172A" fill-opacity="0.78" />
+    <text x="540" y="111" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="700">CROSS-PLATFORM UNIVERSAL · TOP EXCLUSION: 240 px (12.5%)</text>
+    <text x="540" y="166" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.9" font-size="19" font-weight="600">Shorts 240 px (solid) · TikTok 220 px (blue dashed) · Reels 210 px (gold dashed)</text>
+
+    <rect x="64" y="256" width="676" height="72" rx="12" fill="#0F172A" fill-opacity="0.78" stroke="#10B981" stroke-width="2" />
+    <text x="82" y="287" fill="#10B981" font-size="21" font-weight="700">UNIVERSAL SAFE AREA · 852 × 1060 px (X: 48–900, Y: 240–1300)</text>
+    <text x="82" y="314" fill="#E2E8F0" font-size="17" font-weight="500">Intersection of YouTube Shorts, Instagram Reels &amp; TikTok</text>
+
+    <text x="948" y="302" fill="#FFFFFF" font-size="22" font-weight="700">RIGHT</text>
+    <text x="948" y="332" fill="#FFFFFF" font-size="22" font-weight="600">180 px</text>
+    <text x="948" y="360" fill="#FFFFFF" fill-opacity="0.88" font-size="20">(16.7%)</text>
+
+    <rect x="110" y="1648" width="860" height="68" rx="14" fill="#0F172A" fill-opacity="0.78" />
+    <text x="540" y="1693" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="700">BOTTOM EXCLUSION: 620 px (32.3% MAX)</text>
+    <text x="540" y="1750" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.9" font-size="19" font-weight="500">Shorts 620 px · TikTok 580 px · Reels 560 px · Left bleed 48 px</text>
+
+    <text x="540" y="1806" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.82" font-size="20">Shortsy Safe-Zone Reference Pack v1.2.0 · 1080×1920 (9:16) · MIT License</text>
+    <text x="540" y="1838" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.74" font-size="19">Reference guide only — platform UI chrome varies by device, OS, and A/B tests.</text>
+  </g>
+</svg>
